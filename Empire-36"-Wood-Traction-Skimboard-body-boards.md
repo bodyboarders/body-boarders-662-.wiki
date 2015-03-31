@@ -1,0 +1,1 @@
+[Empire 36" Wood Traction Skimboard body boards ](https://www.youtube.com/watch?v=qYqUeMjOdl8)
