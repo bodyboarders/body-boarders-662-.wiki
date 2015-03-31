@@ -1,0 +1,1 @@
+[Empire Riptide Pro CT with Leash body boards ](https://www.youtube.com/watch?v=09kNNhMXdjM)
