@@ -1,0 +1,1 @@
+[Yamo Custom Bodyboards Stand-Up 48" body boards](https://www.youtube.com/watch?v=hesdrOD9pfk)
