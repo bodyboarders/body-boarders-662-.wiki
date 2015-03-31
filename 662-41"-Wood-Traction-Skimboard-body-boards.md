@@ -1,0 +1,1 @@
+[662 41" Wood Traction Skimboard body boards ](https://www.youtube.com/watch?v=eK9cvB6CVUU)
