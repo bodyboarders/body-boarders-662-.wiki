@@ -1,0 +1,1 @@
+[Empire 41" Wood Graphic Skimboard body boards ](https://www.youtube.com/watch?v=FK7tQ5890rc)
