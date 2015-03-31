@@ -1,0 +1,1 @@
+[Cartel AK Model 41.75" Polypro board body boards ](https://www.youtube.com/watch?v=4Lshx-iPSCY)
